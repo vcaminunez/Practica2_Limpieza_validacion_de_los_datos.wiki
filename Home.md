@@ -12,4 +12,6 @@ Carpeta Código: carpeta que contine el código empleado para generar el fichero
 
 Carpeta ficheros: carpeta que contiene todos los ficheros empleados y generados en el transcurso de esta práctica.
 * winequality-red.csv: fichero con los datos originales sin procesar
+* reglas-discretizadas.txt: fichero con las reglas de clasificación obtenidas del modelo de clasifiación
+* datos-discretizados.csv: datos procesados con los que se ha implementado el modelo
 
